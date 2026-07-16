@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-07-16T06:55:00Z",
+  "_captured_run_id": "r_16c2fe9e98544acfb7eb56dc495bd14b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC UNIVARIATE",
+    "NOTE: PROC LIFETEST data=model",
+    "NOTE: PROC LIFETEST completed.",
+    "NOTE: PROC PRINT completed: 5 observations printed, 9 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

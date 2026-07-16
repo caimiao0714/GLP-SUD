@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_hr_gen_hra1_prev",
+  "source_file": "analytical_code.sas",
+  "source_blob_sha": "edc57dab515b7f47fe05d12902b622593b79c166",
+  "source_commit": "c0e26ea382e2b95ebff6ee8fce83e7ac4f550efa",
+  "notes": "Adapted from macro %gen_hra1_prev (aim 1 weighted hazard ratio: incident SUD risk, GLP1 vs SGLT2). Mock 20-row cohort stands in for the PROC SQL join of path_ps.ps&ps_tag... and TIR.rv1_outcome (author's site-specific VA libnames, placeholder paths in source). Truncation-weight logic and the downstream weighted PROC PHREG were split into two macro calls (%gen_hra1_trunc / %gen_hra1_model) instead of one -- a call-boundary refactor only, working around a Jenner bug where a DATA step inside a macro that references a macro variable set via CALL SYMPUT in an immediately preceding DATA step (same macro body) fails to parse; see jenner-language regression test filed for this run. All PROC/DATA statement bodies are otherwise verbatim from the source."
+}
