@@ -1,0 +1,54 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA model
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote model (20 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA model
+
+
+NOTE: Read 20 rows from model.
+NOTE: Wrote model (20 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC UNIVARIATE
+NOTE: Output dataset trun has 1 observations and 2 variables.
+NOTE: DATA trun
+
+
+NOTE: Read 1 rows from trun.
+NOTE: Wrote trun (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA model
+
+
+NOTE: Read 20 rows from model.
+NOTE: Wrote model (20 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC LIFETEST data=model
+
+NOTE: Using Python lifelines version 0.30.3
+NOTE: OUTSURV dataset 'km_wt' written to: /tmp/work/r_16c2fe9e98544acfb7eb56dc495bd14b/work/32ccdb00-f90e-42f9-8f6d-a610d046a9a2/km_wt.avro
+NOTE: PROC LIFETEST completed.
+NOTE: DATA km_opioid_opioid
+
+
+NOTE: Read 5 rows from km_wt.
+NOTE: Wrote km_opioid_opioid (5 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=km_opioid_opioid
+
+NOTE: PROC PRINT completed: 5 observations printed, 9 variables

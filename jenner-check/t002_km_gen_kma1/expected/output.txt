@@ -1,0 +1,96 @@
+                                                The UNIVARIATE Procedure
+                                                    Variable:  iptw
+
+                                                        Moments
+
+N                                 11    Sum Weights                       11
+Mean                        0.988182    Sum Observations           10.870000
+Std Deviation               0.168631    Variance                    0.028436
+Skewness                    0.687293    Kurtosis                   -0.154609
+Uncorrected SS             11.025900    Corrected SS                0.284364
+Coeff Variation            17.064759    Std Error Mean              0.050844
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.988182  Std Deviation  0.168631
+Median    0.960000  Variance       0.028436
+Mode             .  Range          0.550000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.770000
+1%          0.770000
+5%          0.770000
+10%         0.820000
+25% Q1      0.840000
+50% Median  0.960000
+75% Q3      1.110000
+90%         1.190000
+95%         1.320000
+99%         1.320000
+100% Max    1.320000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     0.770000  Value     1.010000
+Value     0.820000  Value     1.050000
+Value     0.840000  Value     1.110000
+Value     0.890000  Value     1.190000
+Value     0.910000  Value     1.320000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         19.43552032  0.000000003
+Sign                      5.5  0.000976562
+Signed Rank                66  0.003345754
+
+The LIFETEST Procedure
+
+                 N
+--------  --------
+Total           20
+Event            5
+Censored        15
+
+Stratum: group = GLP1
+
+                 N
+--------  --------
+Total            9
+Event            3
+Censored         6
+
+Stratum: group = SGLT2
+
+                 N
+--------  --------
+Total           11
+Event            2
+Censored         9
+
+         Test of Equality over Strata          
+
+Test      Chi-Square        DF  Pr > Chi-Square
+--------  ----------  --------  ---------------
+log-rank      0.5688         1           0.4507
+
+                  Weighted Kaplan-Meier survival: GLP1 vs SGLT2, incident opioid-use-disorder outcome
+
+ps_tag  outcome  group  time  SURVIVAL  SDF_STDERR  SDF_LCL  SDF_UCL  _CENSOR_
+SG      opioid   GLP1    449    0.8889      0.1048    0.433   0.9836         0
+SG      opioid   GLP1    553    0.7778      0.1386   0.3648   0.9393         0
+SG      opioid   GLP1    655    0.6667      0.1571   0.2817   0.8783         0
+SG      opioid   SGLT2   502    0.9091      0.0867   0.5081   0.9867         0
+SG      opioid   SGLT2   643    0.8182      0.1163   0.4474   0.9512         0
+

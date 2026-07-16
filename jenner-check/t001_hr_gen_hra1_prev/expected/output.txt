@@ -1,0 +1,91 @@
+                                                The UNIVARIATE Procedure
+                                                    Variable:  iptw
+
+                                                        Moments
+
+N                                 11    Sum Weights                       11
+Mean                        0.988182    Sum Observations           10.870000
+Std Deviation               0.168631    Variance                    0.028436
+Skewness                    0.687293    Kurtosis                   -0.154609
+Uncorrected SS             11.025900    Corrected SS                0.284364
+Coeff Variation            17.064759    Std Error Mean              0.050844
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.988182  Std Deviation  0.168631
+Median    0.960000  Variance       0.028436
+Mode             .  Range          0.550000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.770000
+1%          0.770000
+5%          0.770000
+10%         0.820000
+25% Q1      0.840000
+50% Median  0.960000
+75% Q3      1.110000
+90%         1.190000
+95%         1.320000
+99%         1.320000
+100% Max    1.320000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     0.770000  Value     1.010000
+Value     0.820000  Value     1.050000
+Value     0.840000  Value     1.110000
+Value     0.890000  Value     1.190000
+Value     0.910000  Value     1.320000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         19.43552032  0.000000003
+Sign                      5.5  0.000976562
+Signed Rank                66  0.003345754
+
+        The PHREG Procedure        
+
+Criterion                     Value
+----------------------  -----------
+Number of Observations           20
+Number of Events                  5
+-2 LOG L                     28.310
+Convergence Status      0 Converged
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      0.5624         1      0.4533
+Wald                  0.5477         1      0.4593
+Score (Log-Rank)      0.5688         1      0.4507
+
+                                    Analysis of Maximum Likelihood Estimates                                    
+
+Parameter         DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio  95% Lower CL  95% Upper CL
+----------  --------  --------  --------------  ----------  ----------  ------------  ------------  ------------
+GROUP_GLP1         1   0.67586         0.91325      0.5477      0.4593         1.966         0.328        11.773
+
+                    Hazard Ratios                    
+
+Description  Hazard Ratio  95% Lower CL  95% Upper CL
+-----------  ------------  ------------  ------------
+group_GLP1          1.966         0.328        11.773
+
+                      Weighted hazard ratio: GLP1 vs SGLT2, incident alcohol-use-disorder outcome
+
+ PARAMETER  DF      ESTIMATE        STDERR         CHISQ     PROBCHISQ   HAZARDRATIO
+GROUP_GLP1   1  0.6758561131  0.9132493152  0.5476836576  0.4592656979  1.9657151303
+
